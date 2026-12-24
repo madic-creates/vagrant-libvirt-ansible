@@ -1,4 +1,4 @@
-FROM ghcr.io/vagrant-libvirt/vagrant-libvirt:0.12.2-slim
+FROM ghcr.io/vagrant-libvirt/vagrant-libvirt:0.12.3-slim
 
 ENV DEBIAN_FRONTEND=noninteractive
 
